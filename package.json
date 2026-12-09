@@ -1,0 +1,77 @@
+{
+  "name": "cortico-world-xingtuan",
+  "version": "0.9.1",
+  "description": "记忆星团 · 给 Coo 加一套带出处、带时间、能自动想起来的记忆库，外加翻唱点歌与情绪记录",
+  "license": "MIT",
+  "author": "青",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bailuhanyi/cortico-world-xingtuan.git"
+  },
+  "homepage": "https://github.com/bailuhanyi/cortico-world-xingtuan#readme",
+  "bugs": {
+    "url": "https://github.com/bailuhanyi/cortico-world-xingtuan/issues"
+  },
+  "keywords": [
+    "cortico",
+    "coo",
+    "memory",
+    "world",
+    "qq"
+  ],
+  "type": "module",
+  "main": "./src/index.ts",
+  "files": [
+    "ENV_PROMPT.md",
+    "README.md",
+    "START_HERE.md",
+    "dist/",
+    "guide/",
+    "install/",
+    "install.ps1",
+    "src/",
+    "tools/",
+    "!tools/*-test.mjs",
+    "!tools/selftest.mjs",
+    "!tools/e2e/**",
+    "!tools/eval-set.jsonl"
+  ],
+  "engines": {
+    "node": ">=22.6"
+  },
+  "cortico": {
+    "kind": "world",
+    "api": 6,
+    "displayName": "记忆星团",
+    "webUiClient": "dist/webui.js",
+    "webUiStyle": "dist/webui.css",
+    "tags": [
+      "qq",
+      "music",
+      "emotion",
+      "memory",
+      "local",
+      "internal-state",
+      "sensitive-data"
+    ]
+  },
+  "scripts": {
+    "init": "node tools/init-data.mjs",
+    "doctor": "node tools/doctor.mjs",
+    "test": "node tools/selftest.mjs && node --test tools/access-regression-test.mjs tools/context-eligibility-test.mjs tools/context-test.mjs tools/correction-diagnostics-test.mjs tools/cover-regression-test.mjs tools/eval-e2e-test.mjs tools/graphiti-supersede-test.mjs tools/letta-buffer-test.mjs tools/mem0-atomic-test.mjs tools/memory-diagnostics-test.mjs tools/memory-mechanisms-test.mjs tools/qq-private-parser-test.mjs tools/song-routing-test.mjs tools/source-test.mjs tools/storage-regression-test.mjs tools/v0828-phase1-test.mjs tools/v0829-phase2-test.mjs tools/v0830-phase3-test.mjs tools/v0831-phase1-test.mjs tools/v0832-dedup-test.mjs tools/v0832-hybrid-test.mjs tools/v0833-emotion-test.mjs tools/v0834-ab-test.mjs tools/v0834-entity-harvest-test.mjs tools/v0834-recent-prompt-test.mjs tools/v0835-memory-fix-test.mjs tools/world-regression-test.mjs",
+    "test:context": "node --test tools/context-test.mjs",
+    "test:source": "node --test tools/source-test.mjs",
+    "eval": "node tools/eval.mjs",
+    "eval:grounded": "node tools/eval-grounded.mjs",
+    "eval:e2e": "node tools/eval-e2e.mjs",
+    "grid": "node tools/grid.mjs",
+    "spread": "node tools/measure-spread.mjs",
+    "mood": "node tools/measure-mood.mjs",
+    "emotions": "node tools/seed-emotions.mjs",
+    "backup": "node tools/backup.mjs",
+    "bom": "node tools/fix-ps1-bom.mjs",
+    "release": "node tools/build-release.mjs",
+    "release:strict": "node tools/build-release.mjs --strict",
+    "release:verify": "node tools/build-release.mjs --verify"
+  }
+}

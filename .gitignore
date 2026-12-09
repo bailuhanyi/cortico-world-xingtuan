@@ -1,0 +1,32 @@
+# 构建产物与本地数据，别进版本库
+release/
+backups/
+node_modules/
+.tmp/
+tmp/
+
+# 各类备份
+*.bak
+*.bak-*
+*.bak.*
+*.zip
+
+# 内部协同与规划文档（含本机路径，仅本地保留）
+PROJECT_STATE.md
+PLAN-*.md
+
+# 私有的评测标注（60 条真实私聊问句，只在本机用）
+tools/eval-set.jsonl
+
+# 环境变量、日志与本地数据库兜底
+.env
+.env.*
+*.log
+*.db
+*.sqlite
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
