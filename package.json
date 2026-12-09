@@ -1,6 +1,6 @@
 {
   "name": "cortico-world-xingtuan",
-  "version": "0.9.1",
+  "version": "0.9.2",
   "description": "记忆星团 · 给 Coo 加一套带出处、带时间、能自动想起来的记忆库，外加翻唱点歌与情绪记录",
   "license": "MIT",
   "author": "青",
@@ -13,7 +13,9 @@
     "url": "https://github.com/bailuhanyi/cortico-world-xingtuan/issues"
   },
   "keywords": [
+    "cortico-world",
     "cortico",
+    "coopanion",
     "coo",
     "memory",
     "world",
