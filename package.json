@@ -25,6 +25,7 @@
     "ENV_PROMPT.md",
     "README.md",
     "START_HERE.md",
+    "assets/",
     "dist/",
     "guide/",
     "install/",
@@ -43,6 +44,7 @@
     "kind": "world",
     "api": 6,
     "displayName": "记忆星团",
+    "icon": "assets/icon.png",
     "locales": {
       "zh": {
         "description": "记忆星团：为 Coo 提供带原文出处、双时间线与可逆治理的本地记忆系统，附带 VAD 多维情绪中枢、3D 星图可视化与翻唱点歌。采用五层记忆架构（1 小时近时工作缓冲 → 常驻摘要块 → 三级重要度与八分区命题索引库 → SQLite/Markdown 原文出处存档 → 可选本地语义向量层）。索引与检索采用「BM25 词面 + 四类关联边 PPR 图扩散链式联想 + 本地语义向量 RRF 融合」与可选 Cross-Encoder 精排，配合四道会话隔离闸门与字符预算控制，默认纯本地 20–80ms 响应。内置星图、记忆导航、情绪、记忆审核 4 个自适应明暗面板及 8 个模型工具。"

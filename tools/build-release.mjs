@@ -132,6 +132,9 @@ for (const item of ['package.json', 'src', 'dist', 'tools', 'ENV_PROMPT.md']) {
     copyFileInto(src, join(extDst, item));
   }
 }
+if (existsSync(join(ROOT, 'assets'))) {
+  copyInto(join(ROOT, 'assets'), join(extDst, 'assets'));
+}
 if (!includeEval) console.log('  跳过 : tools/eval-set.jsonl（真实私聊标注，--include-eval 才带）');
 
 // 发行包里没有 build-release.mjs，把指向它的 npm script 摘掉，免得装了之后 `npm run release` 骗人
